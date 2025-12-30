@@ -1,48 +1,50 @@
-# 📱 Todo App
+# 📱 SwiftfulCrypto App
 
-A clean and simple **SwiftUI Todo App** that helps you stay organized.  
-View your **Incomplete** and **Completed** tasks in separate sections and manage them with ease.
+A clean and complex **SwiftUI Crypto App** that helps you stay organized.  
+View, Sort and Add/Edit the top crypto coins to your portfolio
 
 ---
 
 ## ✨ Features
 
-- 🗂️ View incomplete and completed tasks in separate sections
-- ➕ Add new tasks
-- ✏️ Edit existing tasks
-- 🗑️ Delete tasks with a swipe
-- 🔄 Move tasks between incomplete and complete
-- 🔍 Search for tasks in real-time
-- 🎨 Clean, modern SwiftUI design
+📊 Live price tracking for top cryptocurrencies
+💼 Add & edit portfolio holdings
+💾 Persistent portfolio storage using CoreData
+🔢 Sort coins by rank, price, or holdings
+📈 Detailed statistics view for each coin
+🔍 Search coins by name or symbol
+🎨 Clean, modern SwiftUI UI
 
 ---
 
 ## 📸 Screenshots
 
-### Incomplete & Completed Tasks
-
-| Incomplete Tasks                      | Completed Tasks                      |
+| Live Prices                      | Portfolio                      |
 | ------------------------------------- | ------------------------------------ |
-| ![](Screenshots/incomplete-tasks.png) | ![](Screenshots/completed-tasks.png) |
+| ![](Screenshots/liveprices.png) | ![](Screenshots/portfolio.png) |
 
-### Add & Edit Task
+### Add/Edit Coin
 
-| Add Task                      | Edit Task                      |
-| ----------------------------- | ------------------------------ |
-| ![](Screenshots/add-todo.png) | ![](Screenshots/edit-todo.png) |
+![](Screenshots/add_edit.png)
 
-### Swipe Gesture
+### Settings Screen
 
-![](Screenshots/swipe-gesture.png)
+![](Screenshots/settings.png)
+
+### Detail Screen
+
+![](Screenshots/detail.png)
 
 ---
 
 ## 🚀 Tech Stack
 
 - SwiftUI
-- MVVM Architecture
+- MVVM-C Architecture
 - Combine
 - Local storage using CoreData
+- Animations
+- Custom Animated Launch Screen
 
 ---
 
@@ -51,13 +53,13 @@ View your **Incomplete** and **Completed** tasks in separate sections and manage
 Clone the repository:
 
 ```bash
-git clone https://github.com/gRajesh-3/TodoList.git
+git clone https://github.com/gRajesh-3/SwiftfulCrypto.git
 ```
 
 Open the project:
 
 ```bash
-open TodoList.xcodeproj
+open SwiftfulCrypto.xcodeproj
 ```
 
 Run in Xcode.
