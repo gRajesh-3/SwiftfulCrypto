@@ -1,0 +1,46 @@
+# =========================
+# Xcode
+# =========================
+DerivedData/
+.build/
+
+# User-specific Xcode data (DO NOT COMMIT)
+xcuserdata/
+*.xcuserstate
+*.xcbkptlist
+*.xccheckout
+*.xcscmblueprint
+
+# Workspace user data (ignore)
+*.xcworkspace/xcuserdata/
+*.xcworkspace/contents.xcworkspacedata
+
+# =========================
+# Swift Package Manager
+# =========================
+.build/
+Packages/
+
+# Commit Package.resolved for apps (important!)
+# Package.resolved
+
+# =========================
+# Logs & temp files
+# =========================
+*.log
+*.tmp
+*.swp
+*.DS_Store
+
+# =========================
+# Build artifacts
+# =========================
+*.ipa
+*.dSYM
+*.dSYM.zip
+
+# =========================
+# Environment & secrets
+# =========================
+.env
+.env.*
